@@ -7,8 +7,9 @@ Live: <https://mitselek.github.io/rview/>
 
 ## What it does
 
-- One slider: **model** (the drawn part) → **print** (the beads as laid, in the plastic's colour) →
-  **gcode** (the beads coloured by strategy). In between, the model fades to glass over the beads.
+- One slider: **model** (the drawn part) → **gcode** (the beads as laid). In between, the model fades to
+  glass over the beads. A tick box colours the beads by kind of line, or shows them in the plastic's
+  own colour (until 0.2.20 that was the slider's middle, called print; old links still open as they did).
 - Opacity per strategy (the single-path skin and each slicer line type), a height cut and a rough
   half section.
 - Hop arrows at the gcode end: where the strand is cut (the arrow's tip at the cut) and where it
